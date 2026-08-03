@@ -1,0 +1,15 @@
+__pycache__/
+
+.ipynb_checkpoints/
+
+*.pyc
+
+.env
+
+venv/
+
+.venv/
+
+*.pkl
+
+*.joblib
